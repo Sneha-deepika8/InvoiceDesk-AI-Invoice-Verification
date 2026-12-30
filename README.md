@@ -187,9 +187,7 @@ I reviewed and tested the generated suggestions and made changes based on the ap
 - Improve error handling and automated test coverage.
 - Add export and integration features for existing payment systems.
 
-## Demo
 
-**Video demonstration:** : https://drive.google.com/file/d/12jmE2BOh0Dbrz3McQN9_dix08ULU7eMP/view?usp=sharing
 
 ## Application Screenshots
 
@@ -219,4 +217,8 @@ I reviewed and tested the generated suggestions and made changes based on the ap
 <img width="1591" height="806" alt="image" src="https://github.com/user-attachments/assets/27d83cb7-a03f-4893-8a7a-f508ffb8f251" />
 
 ![Human Review]
+
+## Demo
+
+**Video demonstration:** : https://drive.google.com/file/d/12jmE2BOh0Dbrz3McQN9_dix08ULU7eMP/view?usp=sharing
 
