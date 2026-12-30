@@ -56,7 +56,7 @@ It allows a user to upload an invoice, extract structured information, review th
 ### Main technologies
 
 **Backend**
-- Java 17
+- Java 22
 - Spring Boot
 - Spring Data JPA
 - Hibernate
@@ -91,7 +91,7 @@ It allows a user to upload an invoice, extract structured information, review th
 ### How to run the project
 
 **Prerequisites**
-- Java 17 or later
+- Java 22
 - Maven
 - Node.js and npm
 - MySQL
@@ -116,7 +116,7 @@ Set these variables in your terminal. Replace the database password with your ow
 
 ```powershell
 $env:DB_USERNAME="root"
-$env:DB_PASSWORD="YOUR_MYSQL_PASSWORD"
+$env:DB_PASSWORD="Sneha@123"
 $env:AI_MODE="mock"
 ```
 
@@ -189,5 +189,5 @@ I reviewed and tested the generated suggestions and made changes based on the ap
 
 ## Demo
 
-**Video demonstration:** [Add your 3–5 minute demo video link here]
+**Video demonstration:** 
 
