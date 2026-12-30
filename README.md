@@ -189,5 +189,34 @@ I reviewed and tested the generated suggestions and made changes based on the ap
 
 ## Demo
 
-**Video demonstration:** 
+**Video demonstration:** : https://drive.google.com/file/d/12jmE2BOh0Dbrz3McQN9_dix08ULU7eMP/view?usp=sharing
+
+## Application Screenshots
+
+### Dashboard
+<img width="1595" height="813" alt="image" src="https://github.com/user-attachments/assets/ba366439-05c9-42e5-8846-3efd6d47c7c1" />
+
+![InvoiceDesk Dashboard]
+
+### Invoice Upload
+<img width="1597" height="802" alt="image" src="https://github.com/user-attachments/assets/cc6d1ca6-ac98-4c71-a00b-a7f58c90cc87" />
+
+![Invoice Upload]
+
+### Extracted Invoice Details
+<img width="1595" height="813" alt="image" src="https://github.com/user-attachments/assets/24c7b5d2-d2c5-4fc0-b2cd-844a09d1a91f" />
+
+![Extracted Details]
+
+### Duplicate Invoice Detection
+<img width="1600" height="878" alt="image" src="https://github.com/user-attachments/assets/54f94818-cb00-4212-8cb5-6dbc43dfa22e" />
+
+
+![Duplicate Warning]
+
+
+### Human Review
+<img width="1591" height="806" alt="image" src="https://github.com/user-attachments/assets/27d83cb7-a03f-4893-8a7a-f508ffb8f251" />
+
+![Human Review]
 
